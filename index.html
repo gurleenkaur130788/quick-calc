@@ -100,7 +100,7 @@
             }
             display.value = Function('"use strict"; return (' + display.value + ')')();
             if (!Number.isFinite(Number(display.value))) throw new Error();
-        } catch {
+       } catch {
             display.value = "Error";
         }
     }
